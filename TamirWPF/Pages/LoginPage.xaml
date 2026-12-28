@@ -8,14 +8,14 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="LoginPage">
 
-    <Grid Background="#F4F5F7">
+    <Grid Background="White">
         <Grid.RowDefinitions>
             <RowDefinition Height="75"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <!-- TOP NAVBAR -->
-        <Border Grid.Row="0" Background="#E5322B">
+        <!-- TOP  -->
+        <Border Grid.Row="0" Background="Crimson">
             <Grid Margin="25,0">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto"/>
@@ -24,7 +24,7 @@
                 </Grid.ColumnDefinitions>
 
                 <!-- LOGO -->
-                <TextBlock Text="SHOPZONE"
+                <TextBlock Text="TamirExpress"
                        FontSize="27"
                        FontWeight="Bold"
                        Foreground="White"
@@ -93,66 +93,66 @@
             </Grid>
         </Border>
 
-        <!-- MAIN CONTENT -->
-        <Grid Grid.Row="1" Margin="35">
+        <!-- MAIN -->
+        <Grid Grid.Row="1" Margin="20">
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*"/>
-                <ColumnDefinition Width="420"/>
+                <ColumnDefinition Width="*" MinWidth="0"/>
+                <ColumnDefinition Width="420" MinWidth="0"/>
             </Grid.ColumnDefinitions>
 
-            <!-- LEFT SIDE -->
+            <!-- LEFT -->
             <StackPanel Grid.Column="0"
-                    VerticalAlignment="Center"
-                    Margin="35">
+                VerticalAlignment="Center"
+                Margin="15">
 
-                <TextBlock Text="Welcome to SHOPZONE!"
-                       FontSize="38"
-                       FontWeight="Bold"
-                       Foreground="#292929"
-                       TextWrapping="Wrap"/>
+                <TextBlock Text="TamirExpress!"
+                   FontSize="36"
+                   FontWeight="Bold"
+                   Foreground="OrangeRed"
+                   TextWrapping="Wrap"/>
 
-                <TextBlock Text="Discover amazing products at amazing prices."
-                       FontSize="20"
-                       Foreground="#777777"
-                       Margin="0,15,0,25"
-                       TextWrapping="Wrap"/>
+                <TextBlock Text="Buy things you can't find in supermarkets"
+                   FontSize="20"
+                   Foreground="Gray"
+                   Margin="0,15,0,25"
+                   TextWrapping="Wrap"/>
 
                 <TextBlock Text="🛍️  Thousands of products"
-                       FontSize="17"
-                       Margin="0,8"/>
+                   FontSize="17"
+                   Margin="0,8"/>
 
                 <TextBlock Text="🚚  Great shopping experience"
-                       FontSize="17"
-                       Margin="0,8"/>
+                   FontSize="17"
+                   Margin="0,8"/>
 
                 <TextBlock Text="⭐  Deals you don't want to miss"
-                       FontSize="17"
-                       Margin="0,8"/>
-
+                   FontSize="17"
+                   Margin="0,8"/>
             </StackPanel>
 
             <!-- LOGIN CARD -->
             <Border Grid.Column="1"
-                Background="White"
-                CornerRadius="15"
-                Padding="30"
-                VerticalAlignment="Center"
-                Margin="10"
-                BorderBrush="#E5E5E5"
-                BorderThickness="1">
+            Background="White"
+            CornerRadius="15"
+            Padding="25"
+            VerticalAlignment="Center"
+            Margin="5"
+            BorderBrush="#DDDDDD"
+            BorderThickness="1"
+            MaxWidth="420">
 
                 <StackPanel>
 
                     <TextBlock Text="Login / Register"
                            FontSize="27"
                            FontWeight="Bold"
-                           Foreground="#292929"
+                           Foreground="Black"
                            HorizontalAlignment="Center"
                            Margin="0,0,0,8"/>
 
                     <TextBlock Text="Welcome! Enter your details below."
                            FontSize="13"
-                           Foreground="#888888"
+                           Foreground="Gray"
                            HorizontalAlignment="Center"
                            Margin="0,0,0,25"/>
 
@@ -165,7 +165,7 @@
                          Height="40"
                          FontSize="14"
                          Padding="10,5"
-                         BorderBrush="#DDDDDD"
+                         BorderBrush="Gray"
                          BorderThickness="1"
                          Margin="0,5,0,15"/>
 
@@ -178,7 +178,7 @@
                              Height="40"
                              FontSize="14"
                              Padding="10,5"
-                             BorderBrush="#DDDDDD"
+                             BorderBrush="Gray"
                              BorderThickness="1"
                              Margin="0,5,0,15"/>
 
@@ -191,14 +191,14 @@
                          Height="40"
                          FontSize="14"
                          Padding="10,5"
-                         BorderBrush="#DDDDDD"
+                         BorderBrush="Gray"
                          BorderThickness="1"
                          Margin="0,5,0,20"/>
 
                     <!-- LOGIN BUTTON -->
                     <Button Content="LOGIN"
                         Height="43"
-                        Background="#333333"
+                        Background="Black"
                         Foreground="White"
                         FontWeight="Bold"
                         FontSize="15"
@@ -210,7 +210,7 @@
                     <!-- REGISTER BUTTON -->
                     <Button Content="CREATE ACCOUNT"
                         Height="43"
-                        Background="#FF6A00"
+                        Background="Orange"
                         Foreground="White"
                         FontWeight="Bold"
                         FontSize="15"

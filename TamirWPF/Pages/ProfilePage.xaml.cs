@@ -10,6 +10,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using TamirWPF.Pages;
 
 namespace TamirWPF
 {
@@ -21,6 +22,10 @@ namespace TamirWPF
         public ProfilePage()
         {
             InitializeComponent();
+        }
+        private void BtnCart_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new CartPage());
         }
     }
 }

@@ -27,10 +27,5 @@ namespace TamirWPF
         {
             NavigationService.Navigate(new Pages.LoginPage());
         }
-
-        private void BtnRegister_Click(object sender, RoutedEventArgs e)
-        {
-            NavigationService.Navigate(new Pages.LoginPage());
-        }
     }
 }
