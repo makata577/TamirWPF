@@ -39,5 +39,9 @@ namespace TamirWPF.Pages
                 UpdateCart();
             }
         }
+        private void BtnProfile(object sender, RoutedEventArgs e)
+        {
+            NavigationService.GoBack(); 
+        }
     }
 }

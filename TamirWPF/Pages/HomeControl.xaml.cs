@@ -26,9 +26,7 @@ namespace TamirWPF.Pages
         {
             txtDescription.Text = description;
             txtPrice.Text = price;
-
-            imgProduct.Source = new BitmapImage(
-                new Uri(imagePath, UriKind.RelativeOrAbsolute));
+            imgProduct.Source = new BitmapImage(new Uri(imagePath, UriKind.RelativeOrAbsolute));
         }
     }
 }

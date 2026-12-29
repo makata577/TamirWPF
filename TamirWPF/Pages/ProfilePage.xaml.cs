@@ -27,5 +27,10 @@ namespace TamirWPF
         {
             NavigationService.Navigate(new CartPage());
         }
+
+        private void BtnAddProduct_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }

@@ -15,7 +15,16 @@
             <RowDefinition Height="*"/>
             <RowDefinition Height="80"/>
         </Grid.RowDefinitions>
-
+        
+        <!-- BACK -->
+        <Button Content="Profile" 
+                Height="50" 
+                Width="140" 
+                HorizontalAlignment="Right"
+                VerticalAlignment="Top"
+                Click="BtnProfile"
+                />
+        
         <!-- TITLE -->
         <TextBlock Text="Your Cart"
                    FontSize="27"
@@ -40,6 +49,7 @@
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="Auto"/>
                             </Grid.ColumnDefinitions>
+                            
                             <StackPanel>
                                 <TextBlock Text="{Binding Description}"
                                            FontSize="17"
